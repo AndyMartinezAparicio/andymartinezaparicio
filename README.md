@@ -26,6 +26,8 @@
       <img src="https://img.shields.io/badge/Java-1A1A2E?style=for-the-badge&logo=openjdk&logoColor=A855F7" alt="Java"/>
       <img src="https://img.shields.io/badge/JavaScript-1A1A2E?style=for-the-badge&logo=javascript&logoColor=A855F7" alt="JavaScript"/>
       <img src="https://img.shields.io/badge/Python-1A1A2E?style=for-the-badge&logo=python&logoColor=A855F7" alt="Python"/>
+      <img src="https://img.shields.io/badge/C%23-1A1A2E?style=for-the-badge&logo=dotnet&logoColor=A855F7" alt="C#"/>
+      <img src="https://img.shields.io/badge/C%2B%2B-1A1A2E?style=for-the-badge&logo=cplusplus&logoColor=A855F7" alt="C++"/>
     </td>
   </tr>
   <tr>
