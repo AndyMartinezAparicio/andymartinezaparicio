@@ -1,12 +1,12 @@
 name: Update stats cards
 
 # Genera las tarjetas de estadísticas y las guarda en el repo (sin depender de servidores externos).
-# Una vez por semana (lunes 04:00 UTC) o a mano desde la pestaña Actions.
+# Una vez al día (04:00 UTC) o a mano desde la pestaña Actions.
 # Los commits los firma el bot de GitHub, no Andy: así no suman a sus contribuciones ni a su racha.
 
 on:
   schedule:
-    - cron: "0 4 * * 1"
+    - cron: "0 4 * * *"
   workflow_dispatch:
 
 jobs:
@@ -23,6 +23,8 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&theme=midnight-purple&show_icons=true&include_all_commits=true&count_private=true
           path: profile/stats.svg
+          # Si falla (p. ej. token caducado) se para y conserva las tarjetas anteriores, en vez de guardar una de error.
+          fail_on_error: true
           # GRS_TOKEN (PAT de Andy) cuenta también los repos privados; sin él, solo los públicos.
           token: ${{ secrets.GRS_TOKEN || secrets.GITHUB_TOKEN }}
 
@@ -32,6 +34,7 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&theme=midnight-purple&layout=compact&langs_count=6
           path: profile/top-langs.svg
+          fail_on_error: true
           token: ${{ secrets.GRS_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Commit cards
