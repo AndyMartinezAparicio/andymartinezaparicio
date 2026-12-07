@@ -15,7 +15,7 @@
 - 🎖️ Graduated in Computer Engineering from CUJAE (Technological University of Havana) with the Gold Degree (Título de Oro) and as the top-ranked student of my faculty.
 - 🏆 Qualified for and was a finalist at the ICPC Caribbean Finals.
 - 👨‍🏫 Taught Distributed Systems at CUJAE.
-- 🤖 Proficient in AI-driven software development using the SDD (Spec-Driven Development) methodology.
+- 🤖 Proficient in AI-driven software development across different methodologies, agent tools and harnesses.
 
 ## 🛠️ Tech
 
