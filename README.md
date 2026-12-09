@@ -45,6 +45,9 @@
 ## 📫 Contact
 
 <p align="center">
+  <a href="https://andyaparicio.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-andyaparicio.com-F5B942?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="mailto:martinezaparicioandy@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
