@@ -11,11 +11,16 @@
 ## 👾 About me
 
 - 💻 Computer engineer. I build websites and complex business and customer management systems, delivering complete features end to end: interface, business logic, database and integrations.
-- 🔐 Security: my thesis was a software-based HSM (Hardware Security Module) with symmetric (AES-256-GCM) and asymmetric (RSA, ECDSA) cryptography.
 - 🎖️ Graduated in Computer Engineering from CUJAE (Technological University of Havana) with the Gold Degree (Título de Oro) and as the top-ranked student of my faculty.
 - 🏆 Qualified for and was a finalist at the ICPC Caribbean Finals.
 - 👨‍🏫 Taught Distributed Systems at CUJAE.
 - 🤖 Proficient in AI-driven software development across different methodologies, agent tools and harnesses.
+
+## 🚀 Projects
+
+- 🔐 **[Software HSM](https://github.com/AndyMartinezAparicio/software-hsm-api)**: REST API that safeguards cryptographic keys and digitally signs hashes computed on the client. Java, Spring Boot, AES-256-GCM, RSA and ECDSA.
+- 🧩 **[Agent Blueprint](https://github.com/AndyMartinezAparicio/agent-blueprint)**: template and method for building software with AI agents. Docs as the single source of truth, an orchestrator agent, TDD and review on every task.
+- 🎮 **[Llegar a la CUJAE](https://github.com/AndyMartinezAparicio/GotyCujae)**: 2D pixel-art arcade game for Windows and Android, built as a team in Unity (C#).
 
 ## 🛠️ Tech
 
